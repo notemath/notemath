@@ -1,0 +1,5 @@
+﻿stage1_topk,heatmap_window_size,heatmap_stride,topk_per_tile,pre_nms_topk,heatmap_nms_radius,heatmap_threshold,final_nms_radius,f1,recall,num_predictions
+300,616,154,1,50000,27.72,0.01,80.0,0,0,300
+500,616,154,1,50000,27.72,0.01,80.0,0,0,500
+800,616,154,1,50000,27.72,0.01,80.0,0,0,800
+1000,616,154,1,50000,27.72,0.01,80.0,0,0,1000

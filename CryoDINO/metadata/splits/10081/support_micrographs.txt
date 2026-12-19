@@ -1,0 +1,5 @@
+HCN1apo_0226_2xaligned
+HCN1apo_0481_2xaligned
+HCN1apo_0537_2xaligned
+HCN1apo_0997_2xaligned
+HCN1apo_1064_2xaligned

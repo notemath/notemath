@@ -1,0 +1,16 @@
+candidate_source: heatmap_top300
+candidate_extraction: global_logit_stitch
+subpixel_refine: true
+heatmap_score_min: 0.5
+black_pixel_ratio_max: 0.2
+largest_dark_blob_area_max: 800.0
+peak_sharpness_min: None
+peak_isolation_min: None
+sim_particle_max_min: None
+final_nms_radius: 44.699999999999996
+final_nms_radius_factor: 0.3
+candidate_selection: robust_z
+adaptive_score_threshold: -1.0
+adaptive_separation_min: 0.0
+adaptive_candidate_cap: 111
+adaptive_max_factor: 2.0

@@ -1,0 +1,14 @@
+{
+  "empiar": "10028",
+  "data_root": "REPLACE_WITH_DATA_ROOT",
+  "backbone": "dino",
+  "dino_model": "vit_base_patch16_dinov3",
+  "crop_size": 224,
+  "normalize_mode": "range",
+  "circular_mask": true,
+  "circular_mask_radius_factor": 0.5,
+  "device": "cuda",
+  "use_hard_negatives": false,
+  "use_hard_negative_penalty": false,
+  "inference_batch": 80
+}

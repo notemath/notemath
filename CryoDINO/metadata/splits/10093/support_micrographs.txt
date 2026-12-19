@@ -1,0 +1,5 @@
+stack_101016-2_0079_2x_SumCorr_DW
+stack_101016-2_0144_2x_SumCorr_DW
+stack_101016-2_0162_2x_SumCorr_DW
+stack_101016-2_0163_2x_SumCorr_DW
+stack_101016-2_0284_2x_SumCorr_DW
